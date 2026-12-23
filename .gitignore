@@ -1,0 +1,24 @@
+# Python и сборка
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+*.spec
+
+# Реестры с персональными данными — никогда не публиковать
+*.xlsx
+*.xls
+*.xlsm
+
+# Готовые исполняемые файлы выкладываются через GitHub Releases, не в git
+*.exe
+
+# Папки и результаты работы
+Готовые_Бюллетени/
+BallotPreview/
+*.log
+*.tmp
+~$*
+.vscode/
+.idea/
